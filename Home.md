@@ -1,1 +1,1 @@
-请访问: https://networks.guizhanss.wiki/
+请访问: https://slimefun-addons-wiki.guizhanss.cn/networks/
